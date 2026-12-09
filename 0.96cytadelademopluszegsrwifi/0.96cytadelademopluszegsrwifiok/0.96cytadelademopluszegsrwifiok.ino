@@ -2,7 +2,7 @@
 // płytka esp32 S3  S32 S3 dev module flash mode DIO 80 MH psram Disabled
 // wyświetlacz oled 0.96" najlepij żółto niebieski :)
 // piny SDA 8 , SCL 9
-
+// wejściw w tryb zegara i zmiana stlów przycisk boot
 
 
 
